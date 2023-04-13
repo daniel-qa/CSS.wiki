@@ -17,3 +17,12 @@ https://ytclion.medium.com/css%E6%95%99%E5%AD%B8-%E9%97%9C%E6%96%BCdisplay-inlin
 
 常見行內元素標籤：span、a、input、img
 ```
+
+* inline、block、inline-block差別在哪呢?
+
+> Inline行內元素
+```
+．元素可在同一行內呈現，圖片或文字均不換行，也不會影響其版面配置
+．不可設定長寬，元素的寬高由它的內容撐開
+另外，常聽到行內元素不能設定上下margin/padding，但並非不能設定，是排版不會隨著設定改變，字仍在行內，其他行並不會被推開。
+```

@@ -45,3 +45,31 @@ https://ytclion.medium.com/css%E6%95%99%E5%AD%B8-%E9%97%9C%E6%96%BCdisplay-inlin
 ```
 
 ![](https://miro.medium.com/v2/resize:fit:720/format:webp/1*TXe9x2oHjy2lBOK648FHPQ.png)
+
+範例 3 :display:inline-block
+```
+css
+.box_inline-block{
+border:1px solid black;
+padding:10px;
+margin:10px;
+background-color: yellow;
+display:inline-block;}
+
+..
+```
+
+範例 3 可以發現設定display:inline-block 後，即可同時擁有block可設定寬高的屬性，但其排版仍像inline屬性，並不會向右占滿整個容器。
+
+display還有很多其他屬性，我們就先介紹到這裡;}
+以上範例也可以在codepen裡面自己嘗試↓↓↓↓↓
+
+https://codepen.io/YTCLion/pen/eYYgyyg
+
+參考資料：
+
+https://www.w3schools.com/cssref/pr_class_display.asp
+
+https://developer.mozilla.org/en-US/docs/Web/CSS/display
+
+http://zh-tw.learnlayout.com/display.html

@@ -2,10 +2,18 @@
 
 https://ytclion.medium.com/css%E6%95%99%E5%AD%B8-%E9%97%9C%E6%96%BCdisplay-inline-inline-block-block%E7%9A%84%E5%B7%AE%E5%88%A5-1034f38eda82
 
-*
+* 誰是區塊元素(block)? 誰是行內元素(inline)?
 ```
 每一個html標籤元素都會有一個預設的display屬性，標籤基本上大部分可分為兩種顯示模式，
 一種是行內元素(inline)，另一種為區塊元素(block)，
 我們可以在CSS內加入display來賦予新的屬性，以改變其原本特性，利用它來呈現我們想要的排版。
+```
 
+* 誰是區塊元素(block)? 誰是行內元素(inline)?
+```
+在使用並設定display屬性時，應了解標籤原本的屬性是區塊元素還是行內元素，以下為兩者常見的標籤：
+
+常見區塊元素標籤：div、ul li、p、h1
+
+常見行內元素標籤：span、a、input、img
 ```

@@ -36,3 +36,10 @@ https://ytclion.medium.com/css%E6%95%99%E5%AD%B8-%E9%97%9C%E6%96%BCdisplay-inlin
 ```
 
 ![](https://miro.medium.com/v2/resize:fit:720/format:webp/1*78ioQzWdXdq-BkWaFEUJdw.png)
+
+* inline-block行內區塊
+```
+．以inline的方式呈現，但同時擁有block的屬性
+．可設定元素的寬高/margin/padding
+．可水平排列
+```

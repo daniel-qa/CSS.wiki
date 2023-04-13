@@ -1,3 +1,9 @@
+### display 基本的設定
+
+<div style="display:inline">標籤的顯示模式設定為 inline</div>
+<span style="display:block">標籤的顯示模式設定為 block</span>
+<nav style="display:none">標籤的顯示模式設定為 none (隱藏)</nav>
+
 ### 關於display:inline、block、inline-block的差別 
 
 https://ytclion.medium.com/css%E6%95%99%E5%AD%B8-%E9%97%9C%E6%96%BCdisplay-inline-inline-block-block%E7%9A%84%E5%B7%AE%E5%88%A5-1034f38eda82
